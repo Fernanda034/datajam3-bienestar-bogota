@@ -1,0 +1,21 @@
+# DataJam Multiuniversitario 2026 - Alcaldia de Bogota
+# Bienestar Bogota - dependencias del proyecto
+#
+# Instalar con: pip install -r requirements.txt
+
+# Manipulacion y carga de datos
+pandas>=2.2
+numpy>=1.26
+openpyxl>=3.1        # lectura de archivos .xlsx (base cruda y diccionario de datos)
+
+# Analisis estadistico y modelado
+scipy>=1.11
+statsmodels>=0.14    # regresiones (logit/GLM) ponderadas para 03_modelado.ipynb
+
+# Visualizacion
+matplotlib>=3.8
+
+# Notebooks
+jupyter>=1.0
+ipykernel>=6.29
+nbconvert>=7.16      # ejecutar/exportar notebooks desde linea de comandos
